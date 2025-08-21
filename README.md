@@ -1,16 +1,38 @@
-## Hi there 👋
+Hi there 👋, I’m Emmanuel
 
-<!--
-**Emmanuel1023-ops/Emmanuel1023-ops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 About Me
 
-Here are some ideas to get you started:
+I’m a passionate learner currently exploring the world of programming and technology. I enjoy solving problems, building projects, and learning new skills that help me grow as a developer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎯 Current Learning Goals
+
+Strengthening my foundation in programming and computer science basics
+
+Learning how to build real-world applications
+
+Exploring open-source contributions and collaboration on GitHub
+
+
+💻 Technologies & Languages I’m Studying
+
+Python 🐍
+
+HTML, CSS, JavaScript 🌐
+
+Git & GitHub 🔧
+
+
+📂 Current Projects / Coursework
+
+Beginner programming projects to practice logic and syntax
+
+Coursework assignments from my programming class
+
+📫 How to Reach Me
+
+Email: ruebenemmanuel33@gmail.com
+
+GitHub:https://github.com/Emmanuel1023-ops/Emmanuel1023-ops.git
+
+
+
